@@ -159,7 +159,7 @@ Explanation:
 - Event row locking and seat checks prevent overbooking; cancelling restores seats exactly once and keeps the booking row.
 - Organizer self-booking is rejected by a trigger, and cancelled → confirmed is blocked.
 - Use of `INNER JOIN`, `NOT EXISTS`, `WHERE`, `GROUP BY`, `HAVING`, `COUNT` and `SUM`.
-- Queries tested in PostgreSQL against the sample dataset (5 users, 7 events, 15 bookings), with repeatable rule checks in `tests/rules_test.sql`.
+- Queries tested in PostgreSQL against the sample dataset (5 users, 7 events, 15 bookings).
 
 ---
 
